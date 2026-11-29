@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confirmation and review counter for the WDD 131 product review assignment.">
+    <meta name="author" content="Caesare Iván González Vega">
+    <title>Review Submitted | WDD 131</title>
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/review.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="brand">WDD 131 <span>• Product Reviews</span></p>
+            <p class="header-note">Review confirmation</p>
+        </div>
+    </header>
+
+    <main class="page-wrapper confirmation-page">
+        <section class="confirmation-card" aria-live="polite">
+            <div class="confirmation-icon" aria-hidden="true">✓</div>
+            <h1 id="confirmation-title">Thank you for your review!</h1>
+            <p id="confirmation-message">Your product review was submitted successfully.</p>
+            <p id="product-summary" class="product-summary"></p>
+            <div id="counter-panel" class="counter-panel">
+                <span class="counter-label">Reviews submitted from this browser</span>
+                <strong id="review-count">0</strong>
+            </div>
+            <a class="submit-button back-button" href="form.html">Write Another Review</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> | Caesare Iván González Vega | Baja California, Mexico</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Share your experience with a product using this accessible review form for WDD 131.">
+    <meta name="author" content="Caesare Iván González Vega">
+    <title>Product Review | WDD 131</title>
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/form.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="brand">WDD 131 <span>• Product Reviews</span></p>
+            <p class="header-note">Share your product experience</p>
+        </div>
+    </header>
+
+    <main class="page-wrapper">
+        <div class="page-intro">
+            <p class="eyebrow">WEEK 05 ASSIGNMENT</p>
+            <h1>Product Review</h1>
+            <p>Your feedback helps others make informed choices. Fields marked * are required.</p>
+        </div>
+
+        <form action="review.html" method="get" class="review-form">
+            <div class="form-field">
+                <label for="product">Product Name <span class="required">*</span></label>
+                <select id="product" name="product" required>
+                    <option value="" disabled selected>Select a Product ...</option>
+                </select>
+            </div>
+
+            <fieldset class="form-field rating-fieldset">
+                <legend>Overall Rating <span class="required">*</span></legend>
+                <div class="rating-options">
+                    <label for="rating1"><input id="rating1" type="radio" name="rating" value="1" required><span>1 ☆</span></label>
+                    <label for="rating2"><input id="rating2" type="radio" name="rating" value="2" required><span>2 ☆</span></label>
+                    <label for="rating3"><input id="rating3" type="radio" name="rating" value="3" required><span>3 ☆</span></label>
+                    <label for="rating4"><input id="rating4" type="radio" name="rating" value="4" required><span>4 ☆</span></label>
+                    <label for="rating5"><input id="rating5" type="radio" name="rating" value="5" required><span>5 ☆</span></label>
+                </div>
+            </fieldset>
+
+            <div class="form-field">
+                <label for="installation-date">Date of Installation <span class="required">*</span></label>
+                <input type="date" id="installation-date" name="installationDate" required>
+            </div>
+
+            <fieldset class="form-field features-fieldset">
+                <legend>Which features did you find useful?</legend>
+                <p class="field-hint">Check all that apply.</p>
+                <div class="checkbox-options">
+                    <label for="durability"><input type="checkbox" id="durability" name="features" value="durability">Durability</label>
+                    <label for="ease-of-use"><input type="checkbox" id="ease-of-use" name="features" value="ease-of-use">Ease of Use</label>
+                    <label for="performance"><input type="checkbox" id="performance" name="features" value="performance">Performance</label>
+                    <label for="design"><input type="checkbox" id="design" name="features" value="design">Design</label>
+                </div>
+            </fieldset>
+
+            <div class="form-field">
+                <label for="written-review">Written Review <span class="optional">(optional)</span></label>
+                <textarea id="written-review" name="writtenReview" rows="5" placeholder="Tell us what you liked or what could be improved..."></textarea>
+            </div>
+
+            <div class="form-field">
+                <label for="username">Your Name <span class="optional">(optional)</span></label>
+                <input type="text" id="username" name="username" autocomplete="name" placeholder="Your name">
+            </div>
+
+            <input type="submit" value="Submit Product Review" class="submit-button">
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> | Caesare Iván González Vega | Baja California, Mexico</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>

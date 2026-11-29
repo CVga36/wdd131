@@ -1,0 +1,204 @@
+/* WDD 131 - Week 05 Product Review Form */
+:root {
+    --navy: #193a55;
+    --navy-dark: #112e45;
+    --page-bg: #f0f4f7;
+    --white: #ffffff;
+    --text: #243443;
+    --muted: #566777;
+    --accent: #d19735;
+    --border: #c7d2db;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--page-bg);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.55;
+}
+
+.site-header {
+    color: var(--white);
+    background: var(--navy);
+    border-bottom: 4px solid var(--accent);
+}
+
+.header-inner {
+    max-width: 960px;
+    margin: auto;
+    padding: 1rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.3rem 1rem;
+}
+
+.brand, .header-note { margin: 0; }
+.brand { font-size: 1.15rem; font-weight: 700; }
+.brand span { font-weight: 400; }
+.header-note { font-size: 0.9rem; color: #e3ecf2; }
+
+.page-wrapper {
+    flex: 1;
+    width: min(100% - 2rem, 720px);
+    margin: 2rem auto 3rem;
+}
+
+.page-intro { margin-bottom: 1.5rem; }
+.eyebrow {
+    color: var(--navy);
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+}
+
+h1 {
+    margin: 0.2rem 0 0.7rem;
+    color: var(--navy-dark);
+    font-size: clamp(1.8rem, 5vw, 2.5rem);
+}
+
+.page-intro p:last-child { margin-bottom: 0; color: var(--muted); }
+
+.review-form, .confirmation-card {
+    background: var(--white);
+    padding: 1.5rem;
+    border: 1px solid #dde4ea;
+    border-radius: 12px;
+    box-shadow: 0 8px 28px rgb(15 39 58 / 7%);
+}
+
+.form-field { margin: 0 0 1.45rem; }
+.form-field > label, .form-field legend {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+    color: var(--navy-dark);
+}
+
+.required { color: #ad3225; }
+.optional, .field-hint { font-weight: 400; color: var(--muted); font-size: 0.9rem; }
+.field-hint { margin: 0.2rem 0 0.65rem; }
+
+select, input[type="date"], input[type="text"], textarea {
+    width: 100%;
+    min-height: 46px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.7rem 0.8rem;
+    background: var(--white);
+    color: var(--text);
+    font: inherit;
+}
+
+textarea { resize: vertical; min-height: 125px; }
+
+fieldset.form-field { border: 0; padding: 0; min-width: 0; }
+fieldset.form-field legend { padding: 0; }
+
+.rating-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+}
+
+.rating-options label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    cursor: pointer;
+    padding: 0.55rem 0.65rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: #f8fafc;
+}
+
+.rating-options input, .checkbox-options input {
+    width: 1.15rem;
+    height: 1.15rem;
+    accent-color: var(--navy);
+    cursor: pointer;
+}
+
+.rating-options label:has(input:checked) {
+    border-color: var(--navy);
+    background: #e8f2fa;
+}
+
+.checkbox-options {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+}
+
+.checkbox-options label { display: flex; align-items: center; gap: 0.7rem; cursor: pointer; }
+
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.submit-button {
+    display: inline-block;
+    width: 100%;
+    padding: 0.9rem 1.2rem;
+    border: 0;
+    border-radius: 7px;
+    background: var(--navy);
+    color: var(--white);
+    font: inherit;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.submit-button:hover { background: var(--navy-dark); }
+
+footer {
+    margin-top: auto;
+    padding: 1.2rem 1rem;
+    background: var(--navy);
+    color: var(--white);
+    text-align: center;
+    font-size: 0.87rem;
+}
+footer p { margin: 0.25rem 0; }
+#lastModified { color: #f1d59a; }
+
+.confirmation-page { display: flex; align-items: center; }
+.confirmation-card { width: 100%; text-align: center; }
+.confirmation-icon {
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 1.1rem;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #dff1e9;
+    color: #176448;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+.product-summary { font-weight: 600; }
+.counter-panel {
+    display: grid;
+    gap: 0.35rem;
+    margin: 1.5rem 0;
+    padding: 1rem;
+    background: #edf3f8;
+    border-radius: 8px;
+}
+.counter-label { font-size: 0.95rem; }
+#review-count { color: var(--navy); font-size: 2.5rem; }
+.back-button { max-width: 280px; margin: 0 auto; }
+
+@media screen and (min-width: 640px) {
+    .page-wrapper { margin-top: 3rem; }
+    .review-form, .confirmation-card { padding: 2.25rem; }
+    .checkbox-options { grid-template-columns: repeat(2, 1fr); }
+}
