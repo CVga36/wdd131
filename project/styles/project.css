@@ -1,0 +1,549 @@
+/* WDD 131 - Week 06 */
+/* Night Sky Notebook - Main Styles */
+
+:root {
+    --primary-color: #14213d;
+    --secondary-color: #eaf3ff;
+    --accent-color: #b87917;
+    --text-color: #243047;
+    --white: #ffffff;
+    --light-gray: #f5f7fa;
+}
+
+/* General */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: var(--text-color);
+    background-color: var(--secondary-color);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: Georgia, serif;
+    color: var(--primary-color);
+}
+
+h1 {
+    font-size: 2.3rem;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 1.8rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 4px;
+}
+
+/* Header */
+
+.site-header {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--white);
+}
+
+/* Mobile Navigation */
+
+#menu-button {
+    background: transparent;
+    border: 1px solid var(--white);
+    border-radius: 5px;
+    color: var(--white);
+    padding: 0.4rem 0.8rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+#main-navigation {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 1rem;
+}
+
+#main-navigation.open {
+    display: flex;
+}
+
+#main-navigation a {
+    color: var(--white);
+    padding: 0.8rem;
+    border-radius: 5px;
+}
+
+#main-navigation a:hover,
+#main-navigation a.active {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+}
+
+/* Hero Section */
+
+.hero {
+    background:
+        radial-gradient(
+            circle at 15% 25%,
+            rgba(255, 255, 255, 0.15) 1px,
+            transparent 2px
+        ),
+        radial-gradient(
+            circle at 75% 45%,
+            rgba(255, 255, 255, 0.2) 1px,
+            transparent 2px
+        ),
+        linear-gradient(
+            135deg,
+            #14213d,
+            #253c68
+        );
+
+    background-size:
+        90px 90px,
+        130px 130px,
+        auto;
+
+    color: var(--white);
+    padding: 5rem 1.5rem;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    color: var(--white);
+    font-size: 2.5rem;
+    margin: 1rem 0;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 1rem auto;
+    font-size: 1.05rem;
+}
+
+.subtitle {
+    color: #f0bd69;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+/* Buttons */
+
+.button {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    font-weight: bold;
+    padding: 0.9rem 1.5rem;
+    margin-top: 1.5rem;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.button:hover {
+    background-color: #f0bd69;
+}
+
+/* Main Sections */
+
+.getting-started,
+.featured-section,
+.journal-section {
+    padding: 4rem 1.5rem;
+}
+
+.getting-started {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section-intro {
+    max-width: 700px;
+    margin: 0 auto 2rem;
+}
+
+/* Stargazing Cards */
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.tip-card {
+    background-color: var(--white);
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    border-top: 4px solid var(--accent-color);
+}
+
+.tip-card h3 {
+    margin-top: 0;
+}
+
+.tip-card p {
+    margin-bottom: 0;
+}
+
+/* Featured Constellations Section */
+
+.featured-section {
+    background-color: var(--white);
+}
+
+.featured-content {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Observation Journal Section */
+
+.journal-section {
+    background-color: var(--secondary-color);
+    text-align: center;
+}
+
+.journal-section p {
+    max-width: 700px;
+    margin: 1rem auto;
+}
+
+/* Footer */
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+footer p {
+    margin: 0.5rem 0;
+}
+
+footer a {
+    color: #f0bd69;
+    text-decoration: underline;
+}
+
+footer a:hover {
+    color: var(--white);
+}
+
+#lastModified {
+    font-size: 0.9rem;
+    color: #e0e8f5;
+}
+
+/* Tablet and Desktop */
+
+@media screen and (min-width: 48rem) {
+
+    .header-container {
+        flex-wrap: nowrap;
+    }
+
+    #menu-button {
+        display: none;
+    }
+
+    #main-navigation {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 0.5rem;
+        width: auto;
+        margin-top: 0;
+    }
+
+    .hero {
+        padding: 7rem 2rem;
+    }
+
+    .hero h1 {
+        font-size: 3.5rem;
+    }
+
+    .tips-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .getting-started,
+    .featured-section,
+    .journal-section {
+        padding: 5rem 2rem;
+    }
+
+}
+/* Constellation Guide */
+
+.constellations-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
+
+.page-heading {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.page-heading p {
+    max-width: 650px;
+    margin: 1rem auto;
+}
+
+.constellations-section h2 {
+    text-align: center;
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 2rem 0;
+}
+
+.filter-buttons button {
+    background-color: var(--white);
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 0.75rem 1.25rem;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.filter-buttons button:hover,
+.filter-buttons button.selected {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+#results-count {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.constellation-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.constellation-card {
+    background-color: var(--white);
+    padding: 2rem;
+    border-radius: 10px;
+    border-top: 4px solid var(--accent-color);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.constellation-card h3 {
+    margin-top: 0;
+}
+
+@media screen and (min-width: 48rem) {
+
+    .constellation-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+/* Observation Journal */
+
+.journal-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
+
+.journal-container {
+    background-color: var(--white);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    margin-bottom: 3rem;
+}
+
+.journal-container h2 {
+    margin-top: 0;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #a8b5c5;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: 2px solid var(--accent-color);
+}
+
+.save-button {
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+#form-message {
+    color: #24633d;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+
+/* Saved Observations */
+
+.saved-observations {
+    margin-top: 3rem;
+}
+
+#observation-count {
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+#observation-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.observation-card {
+    background-color: var(--white);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--accent-color);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.observation-card h3 {
+    margin-top: 0;
+}
+
+.observation-card p {
+    margin: 0.5rem 0;
+}
+
+.clear-button {
+    background-color: #962c32;
+    color: var(--white);
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 2rem;
+    font-weight: bold;
+}
+
+.clear-button:hover {
+    background-color: #702126;
+}
+
+/* Desktop Journal Layout */
+
+@media screen and (min-width: 48rem) {
+
+    #observation-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+/* Week 06 - Astronomy Images */
+
+.sky-photo {
+    max-width: 850px;
+    margin: 2rem auto;
+}
+
+.sky-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.sky-photo figcaption {
+    color: var(--text-color);
+    font-size: 0.9rem;
+    text-align: center;
+    margin-top: 0.75rem;
+}
+
+/* Constellation Images */
+
+.constellation-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-top: 1rem;
+}

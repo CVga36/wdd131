@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Night Sky Notebook is a beginner's guide to astronomy, constellations, stargazing tips, and recording observations.">
+
+    <meta name="author" content="Caesare Iván González Vega">
+
+    <title>Home | Night Sky Notebook</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/project.css">
+
+    <!-- JavaScript -->
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                ✦ Night Sky Notebook
+            </a>
+
+            <button id="menu-button"
+                type="button"
+                aria-label="Toggle navigation"
+                aria-controls="main-navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="main-navigation" aria-label="Main navigation">
+
+                <a href="index.html" class="active" aria-current="page">
+                    Home
+                </a>
+
+                <a href="constellations.html">
+                    Constellations
+                </a>
+
+                <a href="journal.html">
+                    Observation Journal
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Welcome Section -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="subtitle">
+                    A Beginner's Guide to the Stars
+                </p>
+
+                <h1>Discover the Night Sky</h1>
+
+                <p>
+                    Have you ever looked at the stars and wondered
+                    what you were seeing?
+                </p>
+
+                <p>
+                    Night Sky Notebook helps beginners learn about
+                    constellations, explore the night sky, and record
+                    their own astronomical observations.
+                </p>
+
+                <a href="constellations.html" class="button">
+                    Explore Constellations
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Getting Started -->
+        <section class="getting-started">
+
+            <h2>Getting Started with Stargazing</h2>
+
+            <p class="section-intro">
+                You do not need expensive equipment to enjoy
+                astronomy. A little preparation can make your
+                first experience more enjoyable.
+            </p>
+
+            <div class="tips-grid">
+
+                <article class="tip-card">
+
+                    <h3>1. Find a Dark Location</h3>
+
+                    <p>
+                        Choose a safe outdoor location away from
+                        bright city lights. Darker skies make it
+                        easier to see stars and constellations.
+                    </p>
+
+                </article>
+
+                <article class="tip-card">
+
+                    <h3>2. Give Your Eyes Time</h3>
+
+                    <p>
+                        Allow your eyes time to adjust to the
+                        darkness. Avoid looking at bright phone
+                        screens while observing the sky.
+                    </p>
+
+                </article>
+
+                <article class="tip-card">
+
+                    <h3>3. Start with Easy Patterns</h3>
+
+                    <p>
+                        Look for recognizable star patterns.
+                        Orion and the Big Dipper are useful
+                        starting points when they are visible
+                        from your location.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Constellation Information -->
+        <section class="featured-section">
+
+            <div class="featured-content">
+
+                <h2>What Are Constellations?</h2>
+
+                <p>
+                    Constellations are recognized patterns and
+                    regions of stars in the night sky.
+                </p>
+
+                <p>
+                    People have used these patterns for centuries
+                    to tell stories, navigate, and understand
+                    the changing seasons.
+                </p>
+
+                <p>
+                    The constellations you can see depend on
+                    your location, the season, and the time
+                    of night.
+                </p>
+
+                <a href="constellations.html" class="button">
+                    View Constellation Guide
+                </a>
+<figure class="sky-photo">
+    <img
+        src="images/milky-way.webp"
+        alt="Milky Way visible in the night sky"
+        width="960"
+        height="602"
+        loading="lazy"
+        decoding="async"
+    >
+
+    <figcaption>
+        The Milky Way photographed in the night sky.
+    </figcaption>
+</figure>
+            </div>
+
+        </section>
+
+        <!-- Observation Journal -->
+        <section class="journal-section">
+
+            <h2>Keep Your Own Observation Journal</h2>
+
+            <p>
+                Every night brings new opportunities to discover
+                something interesting in the sky.
+            </p>
+
+            <p>
+                Use our Observation Journal to record the date,
+                location, and constellations you observe.
+                Your entries will be saved in your browser.
+            </p>
+
+            <a href="journal.html" class="button">
+                Start Your Journal
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            &copy; <span id="currentyear"></span>
+            | Caesare Iván González Vega
+            | Night Sky Notebook
+        </p>
+
+        <p>
+            <a href="references.html">References</a>
+        </p>
+
+        <p id="lastModified"></p>
+
+    </footer>
+
+</body>
+
+</html>

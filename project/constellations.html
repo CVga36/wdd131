@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Explore famous constellations and discover when to see them in the night sky.">
+
+    <meta name="author" content="Caesare Iván González Vega">
+
+    <title>Constellations | Night Sky Notebook</title>
+
+    <link rel="stylesheet" href="styles/project.css">
+
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/constellations.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                ✦ Night Sky Notebook
+            </a>
+
+            <button id="menu-button"
+                type="button"
+                aria-label="Toggle navigation"
+                aria-controls="main-navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="main-navigation" aria-label="Main navigation">
+
+                <a href="index.html">Home</a>
+
+                <a href="constellations.html"
+                   class="active"
+                   aria-current="page">
+                    Constellations
+                </a>
+
+                <a href="journal.html">
+                    Observation Journal
+                </a>
+
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="constellations-page">
+
+        <section class="page-heading">
+
+            <h1>Explore the Constellations</h1>
+
+            <p>
+                Discover famous star patterns and learn
+                when they are easiest to observe.
+            </p>
+
+            <p>
+                The seasons listed are general guides
+                for observers in the Northern Hemisphere.
+            </p>
+
+        </section>
+
+        <section class="constellations-section">
+
+            <h2>Constellation Guide</h2>
+
+            <div class="filter-buttons">
+
+                <button type="button" data-filter="all" class="selected">
+                    All
+                </button>
+
+                <button type="button" data-filter="winter">
+                    Winter
+                </button>
+
+                <button type="button" data-filter="spring">
+                    Spring
+                </button>
+
+                <button type="button" data-filter="summer">
+                    Summer
+                </button>
+
+                <button type="button" data-filter="autumn">
+                    Autumn
+                </button>
+
+            </div>
+
+            <p id="results-count" aria-live="polite"></p>
+
+            <div id="constellation-cards" class="constellation-grid">
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            &copy; <span id="currentyear"></span>
+            | Caesare Iván González Vega
+            | Night Sky Notebook
+        </p>
+
+        <p>
+            <a href="references.html">References</a>
+        </p>
+
+        <p id="lastModified"></p>
+
+    </footer>
+
+</body>
+</html>
